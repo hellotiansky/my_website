@@ -1,4 +1,13 @@
 checked_at_beijing,date_beijing,run_id,url,outcome,http_status,duration_seconds,error,run_success_count,run_failure_count,run_total,schedule_slot
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://openworld.tianskyblog.ccwu.cc/,SUCCESS,200,0.228,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://study.kittyblog.de5.net/,SUCCESS,200,0.229,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://index.curseen.is-local.org/,SUCCESS,200,0.297,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://jietuba.coolshot.is-cool.dev/,SUCCESS,200,0.154,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://jietuba.openworld.xwx.me/,SUCCESS,200,0.364,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://jietuba.bluesky.xwx.me/,SUCCESS,200,0.492,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://shot.jietuba.hidns.vip/,SUCCESS,200,0.505,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://jietuba.openworld.hidns.co/,SUCCESS,200,0.317,,8,1,9,
+2026-11-29T17:33:17+08:00,2026-11-29,46247955382,https://dropwall.openworld.sryze.cc/,FAILURE,,10.027,URLError: <urlopen error [Errno -3] Temporary failure in name resolution>,8,1,9,
 2026-11-29T07:01:46+08:00,2026-11-29,46199540064,https://index.curseen.is-local.org/,SUCCESS,200,0.199,,7,2,9,
 2026-11-29T07:01:46+08:00,2026-11-29,46199540064,https://openworld.tianskyblog.ccwu.cc/,SUCCESS,200,0.387,,7,2,9,
 2026-11-29T07:01:46+08:00,2026-11-29,46199540064,https://jietuba.coolshot.is-cool.dev/,SUCCESS,200,0.261,,7,2,9,
