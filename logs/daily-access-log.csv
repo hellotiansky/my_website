@@ -1,4 +1,10 @@
 checked_at_beijing,date_beijing,run_id,url,outcome,http_status,duration_seconds,error,run_success_count,run_failure_count,run_total,schedule_slot
+2026-12-12T10:56:39+08:00,2026-12-12,48922174468,https://index.curseen.is-local.org/,SUCCESS,200,0.155,,6,0,6,
+2026-12-12T10:56:39+08:00,2026-12-12,48922174468,https://jietuba.coolshot.is-cool.dev/,SUCCESS,200,0.264,,6,0,6,
+2026-12-12T10:56:39+08:00,2026-12-12,48922174468,https://shot.jietuba.hidns.vip/,SUCCESS,200,0.47,,6,0,6,
+2026-12-12T10:56:39+08:00,2026-12-12,48922174468,https://jietuba.bluesky.xwx.me/,SUCCESS,200,0.764,,6,0,6,
+2026-12-12T10:56:39+08:00,2026-12-12,48922174468,https://jietuba.openworld.hidns.co/,SUCCESS,200,0.512,,6,0,6,
+2026-12-12T10:56:39+08:00,2026-12-12,48922174468,https://jietuba.openworld.xwx.me/,SUCCESS,200,0.778,,6,0,6,
 2026-12-11T10:56:18+08:00,2026-12-11,48701992906,https://index.curseen.is-local.org/,SUCCESS,200,0.146,,6,0,6,
 2026-12-11T10:56:18+08:00,2026-12-11,48701992906,https://jietuba.coolshot.is-cool.dev/,SUCCESS,200,0.255,,6,0,6,
 2026-12-11T10:56:18+08:00,2026-12-11,48701992906,https://jietuba.openworld.hidns.co/,SUCCESS,200,0.242,,6,0,6,
